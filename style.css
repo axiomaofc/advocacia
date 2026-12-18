@@ -347,12 +347,58 @@ h2 {
   margin-bottom: 1.5rem;
 }
 
-/* Split Institucional */
-.split-grid {
+/* Apresentação Institucional Revisada */
+.institutional-mantra {
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  color: var(--gold);
+  margin-bottom: 0.5rem;
+  letter-spacing: 0.03em;
+}
+
+.institutional-grid {
   display: grid;
   grid-template-columns: 1.15fr 0.85fr;
-  gap: 3.5rem;
+  gap: 3rem;
   align-items: start;
+}
+
+.institutional-aside {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.areas-box {
+  background: var(--gray-bg);
+  border: 1px solid var(--border-light);
+  border-top: 3px solid var(--navy);
+  padding: 2rem;
+}
+
+.areas-list {
+  padding-left: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  color: var(--navy);
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.separation-note {
+  margin-top: 1.75rem;
+  padding: 1rem 1.25rem;
+  border-left: 3px solid var(--navy);
+  background: var(--gray-bg);
+  font-size: 0.84rem;
+  color: #2c333d;
+}
+
+.gro-scope-note {
+  font-size: 0.78rem !important;
+  color: rgba(255, 255, 255, 0.72) !important;
+  margin-bottom: 0 !important;
 }
 
 .mvv-mini {
@@ -399,18 +445,7 @@ h2 {
 .differential-card p {
   font-size: 0.93rem;
   color: rgba(255, 255, 255, 0.85);
-  margin-bottom: 1.5rem;
-}
-
-.values-list {
-  list-style: none;
-  border-top: 1px solid rgba(255, 255, 255, 0.12);
-  padding-top: 1.2rem;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0.5rem;
-  font-size: 0.82rem;
-  color: var(--gold);
+  margin-bottom: 1.25rem;
 }
 
 /* Quatro Pilares */
@@ -916,7 +951,7 @@ h2 {
 
 /* Responsividade Mobile */
 @media (max-width: 960px) {
-  .split-grid,
+  .institutional-grid,
   .pillars-grid,
   .gro-banner,
   .gro-page-top,
